@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1560" viewBox="0 0 1560 1560" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1560" height="1560" fill="#ffffff"/>
+<text x="40.0" y="46.0" font-size="30" text-anchor="start" fill="#2b2b2b" font-weight="bold">Schublade – Dübelpositionen (groß)</text>
+<text x="40.0" y="74.0" font-size="16" text-anchor="start" fill="#555555" font-weight="normal">Je Schublade 8 Dübel 6 × 30 mm · alle Maße in cm · Höhen immer ab Unterkante des Teils · 5 Schubladen gleich</text>
+<text x="120.0" y="125.0" font-size="21" text-anchor="start" fill="#2b2b2b" font-weight="bold">1  Front 26,7 × 14,6 cm – Rückseite (Innenseite)</text>
+<rect x="120.0" y="240.0" width="534.0" height="292.0" fill="#ecd2a7" stroke="#2b2b2b" stroke-width="1.6"/>
+<rect x="143.0" y="260.0" width="36.0" height="260.0" fill="none" stroke="#8a8a8a" stroke-width="1.2" stroke-dasharray="6,4"/>
+<rect x="595.0" y="260.0" width="36.0" height="260.0" fill="none" stroke="#8a8a8a" stroke-width="1.2" stroke-dasharray="6,4"/>
+<text x="387.0" y="392.0" font-size="14" text-anchor="middle" fill="#777" font-weight="normal">gestrichelt: hier sitzen die Seiten</text>
+<circle cx="161.0" cy="460.0" r="9" fill="#1e8449" stroke="#fff" stroke-width="2"/>
+<circle cx="161.0" cy="320.0" r="9" fill="#1e8449" stroke="#fff" stroke-width="2"/>
+<circle cx="613.0" cy="460.0" r="9" fill="#1e8449" stroke="#fff" stroke-width="2"/>
+<circle cx="613.0" cy="320.0" r="9" fill="#1e8449" stroke="#fff" stroke-width="2"/>
+<line x1="161.0" y1="210.0" x2="161.0" y2="320.0" stroke="#1f5f99" stroke-width="0.8" stroke-dasharray="4,3"/>
+<line x1="613.0" y1="210.0" x2="613.0" y2="320.0" stroke="#1f5f99" stroke-width="0.8" stroke-dasharray="4,3"/>
+<line x1="120.0" y1="210.0" x2="161.0" y2="210.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="120.0" y1="204.0" x2="120.0" y2="216.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="161.0" y1="204.0" x2="161.0" y2="216.0" stroke="#1f5f99" stroke-width="1.4"/>
+<text x="140.5" y="203.0" font-size="16" text-anchor="middle" fill="#1f5f99" font-weight="bold">2,05</text>
+<line x1="120.0" y1="178.0" x2="613.0" y2="178.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="120.0" y1="172.0" x2="120.0" y2="184.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="613.0" y1="172.0" x2="613.0" y2="184.0" stroke="#1f5f99" stroke-width="1.4"/>
+<text x="366.5" y="171.0" font-size="16" text-anchor="middle" fill="#1f5f99" font-weight="bold">24,65 cm von links</text>
+<line x1="120.0" y1="572.0" x2="654.0" y2="572.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="120.0" y1="566.0" x2="120.0" y2="578.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="654.0" y1="566.0" x2="654.0" y2="578.0" stroke="#1f5f99" stroke-width="1.4"/>
+<text x="387.0" y="565.0" font-size="16" text-anchor="middle" fill="#1f5f99" font-weight="bold">26,7 cm</text>
+<line x1="613.0" y1="460.0" x2="702.0" y2="460.0" stroke="#1f5f99" stroke-width="0.8" stroke-dasharray="4,3"/>
+<line x1="613.0" y1="320.0" x2="702.0" y2="320.0" stroke="#1f5f99" stroke-width="0.8" stroke-dasharray="4,3"/>
+<line x1="694.0" y1="532.0" x2="694.0" y2="460.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="688.0" y1="532.0" x2="700.0" y2="532.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="688.0" y1="460.0" x2="700.0" y2="460.0" stroke="#1f5f99" stroke-width="1.4"/>
+<text x="714.0" y="502.0" font-size="16" text-anchor="start" fill="#1f5f99" font-weight="bold">3,6 cm</text>
+<line x1="784.0" y1="532.0" x2="784.0" y2="320.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="778.0" y1="532.0" x2="790.0" y2="532.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="778.0" y1="320.0" x2="790.0" y2="320.0" stroke="#1f5f99" stroke-width="1.4"/>
+<text x="804.0" y="432.0" font-size="16" text-anchor="start" fill="#1f5f99" font-weight="bold">10,6 cm</text>
+<line x1="654.0" y1="532.0" x2="794.0" y2="532.0" stroke="#1f5f99" stroke-width="0.8" stroke-dasharray="4,3"/>
+<text x="714.0" y="562.0" font-size="14" text-anchor="start" fill="#1f5f99" font-weight="normal">Höhe ab Unterkante</text>
+<text x="944.0" y="260.0" font-size="16" text-anchor="start" fill="#1e8449" font-weight="bold">4 Löcher in die Fläche,</text>
+<text x="944.0" y="284.0" font-size="16" text-anchor="start" fill="#1e8449" font-weight="bold">1,2 cm tief</text>
+<text x="944.0" y="332.0" font-size="16" text-anchor="start" fill="#2b2b2b" font-weight="normal">Die Seiten beginnen</text>
+<text x="944.0" y="356.0" font-size="16" text-anchor="start" fill="#2b2b2b" font-weight="normal">1,15 cm vom Rand und</text>
+<text x="944.0" y="380.0" font-size="16" text-anchor="start" fill="#2b2b2b" font-weight="normal">0,6 cm über der Unterkante</text>
+<text x="944.0" y="404.0" font-size="16" text-anchor="start" fill="#2b2b2b" font-weight="normal">(darunter kommt der Boden).</text>
+<text x="944.0" y="428.0" font-size="16" text-anchor="start" fill="#2b2b2b" font-weight="normal">Lochmitte = Mitte der Seite:</text>
+<text x="944.0" y="452.0" font-size="16" text-anchor="start" fill="#2b2b2b" font-weight="bold">1,15 + 0,9 = 2,05 cm</text>
+<text x="120.0" y="740.0" font-size="21" text-anchor="start" fill="#2b2b2b" font-weight="bold">2  Seite 50 × 13 cm (2 je Schublade) – Innenseite, vorne links</text>
+<rect x="120.0" y="790.0" width="675.0" height="175.5" fill="#ecd2a7" stroke="#2b2b2b" stroke-width="1.6"/>
+<line x1="120.0" y1="780.0" x2="120.0" y2="975.5" stroke="#c0392b" stroke-width="4"/>
+<text x="120.0" y="1025.5" font-size="15" text-anchor="middle" fill="#c0392b" font-weight="bold">vorne</text>
+<rect x="120.0" y="919.0" width="41.0" height="12" fill="#1e8449" stroke="#fff" stroke-width="1.2"/>
+<circle cx="782.9" cy="925.0" r="9" fill="#1e8449" stroke="#fff" stroke-width="2"/>
+<rect x="120.0" y="824.5" width="41.0" height="12" fill="#1e8449" stroke="#fff" stroke-width="1.2"/>
+<circle cx="782.9" cy="830.5" r="9" fill="#1e8449" stroke="#fff" stroke-width="2"/>
+<line x1="782.9" y1="965.5" x2="782.9" y2="1003.5" stroke="#1f5f99" stroke-width="0.8" stroke-dasharray="4,3"/>
+<line x1="120.0" y1="995.5" x2="782.9" y2="995.5" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="120.0" y1="989.5" x2="120.0" y2="1001.5" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="782.9" y1="989.5" x2="782.9" y2="1001.5" stroke="#1f5f99" stroke-width="1.4"/>
+<text x="451.4" y="988.5" font-size="16" text-anchor="middle" fill="#1f5f99" font-weight="bold">49,1 cm von vorne (Mitte Rückstück)</text>
+<line x1="120.0" y1="768.0" x2="795.0" y2="768.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="120.0" y1="762.0" x2="120.0" y2="774.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="795.0" y1="762.0" x2="795.0" y2="774.0" stroke="#1f5f99" stroke-width="1.4"/>
+<text x="457.5" y="761.0" font-size="16" text-anchor="middle" fill="#1f5f99" font-weight="bold">50 cm</text>
+<line x1="782.9" y1="925.0" x2="833.0" y2="925.0" stroke="#1f5f99" stroke-width="0.8" stroke-dasharray="4,3"/>
+<line x1="782.9" y1="830.5" x2="833.0" y2="830.5" stroke="#1f5f99" stroke-width="0.8" stroke-dasharray="4,3"/>
+<line x1="825.0" y1="965.5" x2="825.0" y2="925.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="819.0" y1="965.5" x2="831.0" y2="965.5" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="819.0" y1="925.0" x2="831.0" y2="925.0" stroke="#1f5f99" stroke-width="1.4"/>
+<text x="845.0" y="951.2" font-size="16" text-anchor="start" fill="#1f5f99" font-weight="bold">3 cm</text>
+<line x1="905.0" y1="965.5" x2="905.0" y2="830.5" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="899.0" y1="965.5" x2="911.0" y2="965.5" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="899.0" y1="830.5" x2="911.0" y2="830.5" stroke="#1f5f99" stroke-width="1.4"/>
+<text x="925.0" y="904.0" font-size="16" text-anchor="start" fill="#1f5f99" font-weight="bold">10 cm</text>
+<line x1="795.0" y1="965.5" x2="915.0" y2="965.5" stroke="#1f5f99" stroke-width="0.8" stroke-dasharray="4,3"/>
+<text x="1037.2" y="762.0" font-size="15" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Stirnseite vorne</text>
+<rect x="1025.0" y="780.0" width="24.3" height="175.5" fill="#ecd2a7" stroke="#2b2b2b" stroke-width="1.6"/>
+<circle cx="1037.2" cy="915.0" r="7" fill="#1e8449" stroke="#fff" stroke-width="1.5"/>
+<circle cx="1037.2" cy="820.5" r="7" fill="#1e8449" stroke="#fff" stroke-width="1.5"/>
+<line x1="1025.0" y1="981.5" x2="1037.2" y2="981.5" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="1025.0" y1="975.5" x2="1025.0" y2="987.5" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="1037.2" y1="975.5" x2="1037.2" y2="987.5" stroke="#1f5f99" stroke-width="1.4"/>
+<text x="1031.1" y="974.5" font-size="14" text-anchor="middle" fill="#1f5f99" font-weight="bold">0,9</text>
+<text x="1037.2" y="1005.5" font-size="14" text-anchor="middle" fill="#1f5f99" font-weight="normal">mittig</text>
+<text x="1085.0" y="794.0" font-size="16" text-anchor="start" fill="#1e8449" font-weight="bold">Vorne: 2 Löcher in die</text>
+<text x="1085.0" y="818.0" font-size="16" text-anchor="start" fill="#1e8449" font-weight="bold">Stirnseite, 1,9 cm tief,</text>
+<text x="1085.0" y="842.0" font-size="16" text-anchor="start" fill="#1e8449" font-weight="normal">mittig in der Dicke (0,9 cm)</text>
+<text x="1085.0" y="866.0" font-size="16" text-anchor="start" fill="#1e8449" font-weight="bold">Hinten: 2 Löcher in die</text>
+<text x="1085.0" y="890.0" font-size="16" text-anchor="start" fill="#1e8449" font-weight="bold">Innenfläche, 1,2 cm tief</text>
+<text x="1085.0" y="914.0" font-size="16" text-anchor="start" fill="#2b2b2b" font-weight="normal">Höhe jeweils 3 und 10 cm</text>
+<text x="120.0" y="1120.0" font-size="21" text-anchor="start" fill="#2b2b2b" font-weight="bold">3  Rückstück 20,8 × 13 cm</text>
+<rect x="120.0" y="1170.0" width="416.0" height="260.0" fill="#ecd2a7" stroke="#2b2b2b" stroke-width="1.6"/>
+<rect x="120.0" y="1364.0" width="45.6" height="12" fill="#1e8449" stroke="#fff" stroke-width="1.2"/>
+<rect x="490.4" y="1364.0" width="45.6" height="12" fill="#1e8449" stroke="#fff" stroke-width="1.2"/>
+<rect x="120.0" y="1224.0" width="45.6" height="12" fill="#1e8449" stroke="#fff" stroke-width="1.2"/>
+<rect x="490.4" y="1224.0" width="45.6" height="12" fill="#1e8449" stroke="#fff" stroke-width="1.2"/>
+<line x1="120.0" y1="1464.0" x2="536.0" y2="1464.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="120.0" y1="1458.0" x2="120.0" y2="1470.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="536.0" y1="1458.0" x2="536.0" y2="1470.0" stroke="#1f5f99" stroke-width="1.4"/>
+<text x="328.0" y="1457.0" font-size="16" text-anchor="middle" fill="#1f5f99" font-weight="bold">20,8 cm</text>
+<line x1="536.0" y1="1370.0" x2="574.0" y2="1370.0" stroke="#1f5f99" stroke-width="0.8" stroke-dasharray="4,3"/>
+<line x1="536.0" y1="1230.0" x2="574.0" y2="1230.0" stroke="#1f5f99" stroke-width="0.8" stroke-dasharray="4,3"/>
+<line x1="566.0" y1="1430.0" x2="566.0" y2="1370.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="560.0" y1="1430.0" x2="572.0" y2="1430.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="560.0" y1="1370.0" x2="572.0" y2="1370.0" stroke="#1f5f99" stroke-width="1.4"/>
+<text x="586.0" y="1406.0" font-size="16" text-anchor="start" fill="#1f5f99" font-weight="bold">3 cm</text>
+<line x1="646.0" y1="1430.0" x2="646.0" y2="1230.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="640.0" y1="1430.0" x2="652.0" y2="1430.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="640.0" y1="1230.0" x2="652.0" y2="1230.0" stroke="#1f5f99" stroke-width="1.4"/>
+<text x="666.0" y="1336.0" font-size="16" text-anchor="start" fill="#1f5f99" font-weight="bold">10 cm</text>
+<line x1="536.0" y1="1430.0" x2="656.0" y2="1430.0" stroke="#1f5f99" stroke-width="0.8" stroke-dasharray="4,3"/>
+<text x="784.0" y="1152.0" font-size="15" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Stirnseite</text>
+<rect x="766.0" y="1170.0" width="36.0" height="260.0" fill="#ecd2a7" stroke="#2b2b2b" stroke-width="1.6"/>
+<circle cx="784.0" cy="1370.0" r="8" fill="#1e8449" stroke="#fff" stroke-width="1.5"/>
+<circle cx="784.0" cy="1230.0" r="8" fill="#1e8449" stroke="#fff" stroke-width="1.5"/>
+<line x1="766.0" y1="1456.0" x2="784.0" y2="1456.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="766.0" y1="1450.0" x2="766.0" y2="1462.0" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="784.0" y1="1450.0" x2="784.0" y2="1462.0" stroke="#1f5f99" stroke-width="1.4"/>
+<text x="775.0" y="1449.0" font-size="14" text-anchor="middle" fill="#1f5f99" font-weight="bold">0,9</text>
+<text x="784.0" y="1480.0" font-size="14" text-anchor="middle" fill="#1f5f99" font-weight="normal">mittig</text>
+<text x="846.0" y="1184.0" font-size="16" text-anchor="start" fill="#1e8449" font-weight="bold">Beide Stirnseiten je 2 Löcher,</text>
+<text x="846.0" y="1208.0" font-size="16" text-anchor="start" fill="#1e8449" font-weight="bold">1,9 cm tief,</text>
+<text x="846.0" y="1232.0" font-size="16" text-anchor="start" fill="#1e8449" font-weight="normal">mittig in der Dicke (0,9 cm),</text>
+<text x="846.0" y="1256.0" font-size="16" text-anchor="start" fill="#2b2b2b" font-weight="normal">Höhe 3 und 10 cm</text>
+<text x="846.0" y="1304.0" font-size="16" text-anchor="start" fill="#555555" font-weight="normal">Tipp: erst Seiten und Rückstück</text>
+<text x="846.0" y="1328.0" font-size="16" text-anchor="start" fill="#555555" font-weight="normal">bohren, dann mit den Markier-</text>
+<text x="846.0" y="1352.0" font-size="16" text-anchor="start" fill="#555555" font-weight="normal">spitzen auf die Front übertragen.</text>
+</svg>
