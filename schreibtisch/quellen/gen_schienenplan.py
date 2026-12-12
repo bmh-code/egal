@@ -48,7 +48,7 @@ def dim_h(x1, x2, y, label, size=10, color=DIM):
 W, H = 1560, 1000
 add(f'<rect width="{W}" height="{H}" fill="#ffffff"/>')
 text(40, 44, "Zusatzblatt – Kugelauszüge: Lage der Schienen", 26, weight="bold")
-text(40, 68, "Ergänzung zum Dübelplan · Maße in cm, ab Unterkante der Platte · Schiene 50 × 4,55 × 1,25 cm · Stand 23.11.2026", 14, fill="#555")
+text(40, 68, "Ergänzung zum Dübelplan · Maße in cm, ab Unterkante der Platte · Schiene 50 × 4,55 × 1,25 cm · Stand 12.12.2026", 14, fill="#555")
 text(40, 90, "Jede Fläche so gezeichnet, wie du sie aus dem jeweiligen Schrank siehst. Die rote Linie markiert immer die Vorderkante.", 13, weight="bold")
 
 s = 0.55
@@ -123,20 +123,20 @@ text(40, ty + 20, "An der Schublade (Seite 50 × 13 cm, Außenseite):", 14, "sta
 k = 0.9
 sx0, sy0 = 60, ty + 45
 rect(sx0, sy0, 500 * k, 130 * k, WOOD, INK, 1.3)
-rect(sx0, sy0 + (130 - 42.25 - 45.5) * k, 500 * k, 45.5 * k, RAIL, "#4d5862", 1.2)
-text(sx0 + 250 * k, sy0 + (130 - 42.25 - 22.75) * k + 4, "Schublade-Schiene 50 cm, vorne bündig mit der Innenseite der Front", 10.5, "middle", "#1d2a36", "bold")
+rect(sx0, sy0 + (130 - 52 - 25) * k, 500 * k, 25 * k, RAIL, "#4d5862", 1.2)
+text(sx0 + 250 * k, sy0 + (130 - 52 - 12.5) * k + 4, "inneres Profil 2,5 cm hoch, vorne bündig mit der Front", 10.5, "middle", "#1d2a36", "bold")
 line(sx0, sy0 - 6, sx0, sy0 + 130 * k + 6, RED, 3)
 text(sx0 - 6, sy0 + 130 * k + 18, "vorne (Front)", 10.5, "start", RED, "bold")
-dim_v(sy0 + 130 * k, sy0 + (130 - 42.25) * k, sx0 + 500 * k + 16, "4,2", 9.5, BLUE)
-dim_v(sy0 + (130 - 42.25) * k, sy0 + (130 - 42.25 - 45.5) * k, sx0 + 500 * k + 16, "4,55", 9.5, BLUE)
+dim_v(sy0 + 130 * k, sy0 + (130 - 52) * k, sx0 + 500 * k + 16, "5,2", 9.5, BLUE)
+dim_v(sy0 + (130 - 52) * k, sy0 + (130 - 52 - 25) * k, sx0 + 500 * k + 16, "2,5", 9.5, BLUE)
 dim_v(sy0, sy0 + 130 * k, sx0 + 500 * k + 40, "13 cm", 9.5, DIM)
 tx = sx0 + 500 * k + 70
 for i, (t, c, w) in enumerate([
-    ("Schiene mittig auf der Seite: Unterkante 4,2 cm über der", INK, "normal"),
-    ("Unterkante der Seite (oben bleiben ebenfalls ca. 4,2 cm).", INK, "normal"),
-    ("Dann sitzt die Schublade-Schiene genau auf Höhe der", INK, "normal"),
-    ("Korpusschiene: Seitenunterkante liegt 0,8 cm über dem", INK, "normal"),
-    ("Fachboden (0,2 Luft + 0,6 Boden) → 0,8 + 4,2 = 5 cm.", INK, "bold"),
+    ("Inneres Profil (2,5 cm hoch): Unterkante 5,2 cm über der", INK, "normal"),
+    ("Unterkante der Seite (Mitte ca. 6,5 cm = Mitte der Seite).", INK, "normal"),
+    ("So läuft es genau in der Korpusschiene: deren Unterkante", INK, "normal"),
+    ("liegt 4,2 cm über der Seitenunterkante (5 − 0,8), Mitte", INK, "normal"),
+    ("4,2 + 2,28 = 6,48 → 6,48 − 1,25 = 5,2 cm.", INK, "bold"),
     ("Platz je Seite: (27 − 24,4) / 2 = 1,3 cm für die 1,25 cm breite Schiene.", DIM, "normal"),
 ]):
     text(tx, sy0 + 14 + i * 18, t, 12, "start", c, w)

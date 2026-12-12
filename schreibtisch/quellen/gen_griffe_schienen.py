@@ -101,20 +101,20 @@ k = 1.3
 sx, sy = 120, 720
 text(sx, sy - 60, "2  Schubladenseite 50 × 13 cm – Außenseite, Schiene (inneres Profil)", 21, "start", INK, "bold")
 rect(sx, sy, 500 * k, 130 * k, WOOD)
-rect(sx, sy + (130 - 42 - 45.5) * k, 500 * k, 45.5 * k, RAIL, "#4d5862", 1.6)
-text(sx + 250 * k, sy + (130 - 42 - 22.75) * k + 6, "Schiene 50 cm, 4,55 cm hoch", 15, "middle", "#1d2a36", "bold")
+rect(sx, sy + (130 - 52 - 25) * k, 500 * k, 25 * k, RAIL, "#4d5862", 1.6)
+text(sx + 250 * k, sy + (130 - 52 - 12.5) * k + 6, "inneres Profil 50 cm, 2,5 cm hoch", 15, "middle", "#1d2a36", "bold")
 line(sx, sy - 14, sx, sy + 130 * k + 14, RED, 4)
 text(sx, sy + 130 * k + 40, "vorne (hier sitzt die Front)", 15, "start", RED, "bold")
 xr = sx + 500 * k + 24
-dv(sy + 130 * k, sy + (130 - 42) * k, xr, "4,2 cm")
+dv(sy + 130 * k, sy + (130 - 52) * k, xr, "5,2 cm")
 dv(sy + 130 * k, sy, xr + 110, "13 cm")
 line(sx + 500 * k, sy + 130 * k, xr + 120, sy + 130 * k, BLUE, 0.8, "4,3")
 dh(sx, sx + 500 * k, sy - 20, "50 cm – Schiene vorne bündig, hinten bündig")
 tx = sx + 500 * k + 250
 for i, (t, c, w) in enumerate([
     ("Beide Seiten gleich:", INK, "bold"),
-    ("Unterkante Schiene 4,2 cm über", INK, "normal"),
-    ("der Unterkante der Seite", INK, "normal"),
+    ("Unterkante inneres Profil 5,2 cm", INK, "normal"),
+    ("über der Unterkante der Seite", INK, "normal"),
     ("Vorne bündig an der Front", INK, "normal"),
     ("Erst nur Langlöcher schrauben", GREEN, "bold"),
     ("(2-mm-Bohrer vorbohren)", GREEN, "normal"),

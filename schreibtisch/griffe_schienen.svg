@@ -46,14 +46,14 @@
 <text x="874.0" y="474.0" font-size="16" text-anchor="start" fill="#555555" font-weight="bold">Pappschablone → alle 5 Griffe gleich.</text>
 <text x="120.0" y="660.0" font-size="21" text-anchor="start" fill="#2b2b2b" font-weight="bold">2  Schubladenseite 50 × 13 cm – Außenseite, Schiene (inneres Profil)</text>
 <rect x="120.0" y="720.0" width="650.0" height="169.0" fill="#ecd2a7" stroke="#2b2b2b" stroke-width="1.6"/>
-<rect x="120.0" y="775.2" width="650.0" height="59.1" fill="#9aa3ab" stroke="#4d5862" stroke-width="1.6"/>
-<text x="445.0" y="810.8" font-size="15" text-anchor="middle" fill="#1d2a36" font-weight="bold">Schiene 50 cm, 4,55 cm hoch</text>
+<rect x="120.0" y="788.9" width="650.0" height="32.5" fill="#9aa3ab" stroke="#4d5862" stroke-width="1.6"/>
+<text x="445.0" y="811.1" font-size="15" text-anchor="middle" fill="#1d2a36" font-weight="bold">inneres Profil 50 cm, 2,5 cm hoch</text>
 <line x1="120.0" y1="706.0" x2="120.0" y2="903.0" stroke="#c0392b" stroke-width="4"/>
 <text x="120.0" y="929.0" font-size="15" text-anchor="start" fill="#c0392b" font-weight="bold">vorne (hier sitzt die Front)</text>
-<line x1="794.0" y1="889.0" x2="794.0" y2="834.4" stroke="#1f5f99" stroke-width="1.4"/>
+<line x1="794.0" y1="889.0" x2="794.0" y2="821.4" stroke="#1f5f99" stroke-width="1.4"/>
 <line x1="788.0" y1="889.0" x2="800.0" y2="889.0" stroke="#1f5f99" stroke-width="1.4"/>
-<line x1="788.0" y1="834.4" x2="800.0" y2="834.4" stroke="#1f5f99" stroke-width="1.4"/>
-<text x="806.0" y="867.7" font-size="16" text-anchor="start" fill="#1f5f99" font-weight="bold">4,2 cm</text>
+<line x1="788.0" y1="821.4" x2="800.0" y2="821.4" stroke="#1f5f99" stroke-width="1.4"/>
+<text x="806.0" y="861.2" font-size="16" text-anchor="start" fill="#1f5f99" font-weight="bold">5,2 cm</text>
 <line x1="904.0" y1="889.0" x2="904.0" y2="720.0" stroke="#1f5f99" stroke-width="1.4"/>
 <line x1="898.0" y1="889.0" x2="910.0" y2="889.0" stroke="#1f5f99" stroke-width="1.4"/>
 <line x1="898.0" y1="720.0" x2="910.0" y2="720.0" stroke="#1f5f99" stroke-width="1.4"/>
@@ -64,8 +64,8 @@
 <line x1="770.0" y1="694.0" x2="770.0" y2="706.0" stroke="#1f5f99" stroke-width="1.4"/>
 <text x="445.0" y="693.0" font-size="16" text-anchor="middle" fill="#1f5f99" font-weight="bold">50 cm – Schiene vorne bündig, hinten bündig</text>
 <text x="1020.0" y="734.0" font-size="16" text-anchor="start" fill="#2b2b2b" font-weight="bold">Beide Seiten gleich:</text>
-<text x="1020.0" y="758.0" font-size="16" text-anchor="start" fill="#2b2b2b" font-weight="normal">Unterkante Schiene 4,2 cm über</text>
-<text x="1020.0" y="782.0" font-size="16" text-anchor="start" fill="#2b2b2b" font-weight="normal">der Unterkante der Seite</text>
+<text x="1020.0" y="758.0" font-size="16" text-anchor="start" fill="#2b2b2b" font-weight="normal">Unterkante inneres Profil 5,2 cm</text>
+<text x="1020.0" y="782.0" font-size="16" text-anchor="start" fill="#2b2b2b" font-weight="normal">über der Unterkante der Seite</text>
 <text x="1020.0" y="806.0" font-size="16" text-anchor="start" fill="#2b2b2b" font-weight="normal">Vorne bündig an der Front</text>
 <text x="1020.0" y="830.0" font-size="16" text-anchor="start" fill="#1e8449" font-weight="bold">Erst nur Langlöcher schrauben</text>
 <text x="1020.0" y="854.0" font-size="16" text-anchor="start" fill="#1e8449" font-weight="normal">(2-mm-Bohrer vorbohren)</text>
