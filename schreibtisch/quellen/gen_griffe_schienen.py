@@ -51,50 +51,53 @@ def ext(x1, y1, x2, y2):
 W, H = 1560, 990
 add(f'<rect width="{W}" height="{H}" fill="#ffffff"/>')
 text(40, 46, "Griffe und Schubladenschienen – wo genau?", 30, "start", INK, "bold")
-text(40, 74, "Alle Maße in cm · Griffblech 9,6 × 3,3 cm · Lochabstand der Griffschrauben am eigenen Griff messen (Beispiel unten: 6,4 cm)", 16, "start", DIM)
+text(40, 74, "Alle Maße in cm · Griffblech 8,7 × 4,0 cm · rot: Eckpunkte des Blechs", 16, "start", DIM)
 
 # ================= 1 FRONT (Außenseite) =================
 s = 2.0
 fx, fy = 120, 200
 text(fx, fy - 70, "1  Schubladenfront 26,7 × 14,6 cm – Außenseite (Ansicht von vorne)", 21, "start", INK, "bold")
 rect(fx, fy, 267 * s, 146 * s, WOOD)
-cx, cy = fx + 133.5 * s, fy + (146 - 73) * s
-# Griffblech
-rect(cx - 48 * s, cy - 16.5 * s, 96 * s, 33 * s, BRASS, "#7a5f22", 1.6)
-text(cx, cy - 16.5 * s - 8, "Griffblech 9,6 × 3,3", 13, "middle", "#7a5f22")
-# Mittellinien
-line(cx, fy - 10, cx, fy + 146 * s + 10, "#888", 1, "8,4")
-line(fx - 10, cy, fx + 267 * s + 10, cy, "#888", 1, "8,4")
-# Bohrlöcher (Beispiel 6,4 cm)
-for dxm in (-32, 32):
-    hole(cx + dxm * s, cy)
-# Maße
-dh(fx, cx, fy - 30, "13,35 cm (Mitte)")
-dh(fx, cx - 32 * s, fy + 146 * s + 34, "10,15")
-dh(fx, cx + 32 * s, fy + 146 * s + 66, "16,55 cm von links (bei 6,4 cm Lochabstand)")
-for xx in (cx - 32 * s, cx + 32 * s):
-    ext(xx, cy, xx, fy + 146 * s + 66)
-xr = fx + 267 * s + 30
-ext(cx, cy, xr + 6, cy)
-dv(fy + 146 * s, cy, xr, "7,3 cm (Mitte)")
-line(fx + 267 * s, fy + 146 * s, xr + 10, fy + 146 * s, BLUE, 0.8, "4,3")
-tx = xr + 190
+GW, GH = 87, 40                      # Griffblech (mm)
+x1, x2 = 133.5 - GW / 2, 133.5 + GW / 2   # 90 .. 177
+z1, z2 = 73 - GH / 2, 73 + GH / 2         # 53 .. 93
+X = lambda v: fx + v * s
+Z = lambda v: fy + (146 - v) * s
+rect(X(x1), Z(z2), GW * s, GH * s, BRASS, "#7a5f22", 1.8)
+text(X(133.5), Z(73) + 6, "Griffblech 8,7 × 4,0", 15, "middle", "#4a3a12", "bold")
+for (xx, zz) in ((x1, z1), (x2, z1), (x1, z2), (x2, z2)):
+    add(f'<circle cx="{X(xx):.1f}" cy="{Z(zz):.1f}" r="5" fill="{RED}"/>')
+# Maße waagerecht (unten)
+ext(X(x1), Z(z1), X(x1), fy + 146 * s + 40)
+ext(X(x2), Z(z1), X(x2), fy + 146 * s + 72)
+dh(fx, X(x1), fy + 146 * s + 40, "9,0 cm")
+dh(fx, X(x2), fy + 146 * s + 72, "17,7 cm von links")
+dh(fx, fx + 267 * s, fy - 24, "26,7 cm")
+# Maße senkrecht (rechts)
+xr = fx + 267 * s + 28
+ext(X(x2), Z(z1), xr + 6, Z(z1))
+ext(X(x2), Z(z2), xr + 96, Z(z2))
+dv(fy + 146 * s, Z(z1), xr, "5,3")
+dv(fy + 146 * s, Z(z2), xr + 90, "9,3 cm")
+line(fx + 267 * s, fy + 146 * s, xr + 100, fy + 146 * s, BLUE, 0.8, "4,3")
+text(xr, fy + 146 * s + 26, "von unten", 14, "start", BLUE)
+tx = xr + 210
 for i, (t, c, w) in enumerate([
-    ("Griff mittig auf die Front:", INK, "bold"),
-    ("13,35 cm von links, 7,3 cm hoch", INK, "normal"),
+    ("Eckpunkte des Blechs (rot):", INK, "bold"),
+    ("unten links   9,0 / 5,3 cm", RED, "bold"),
+    ("unten rechts  17,7 / 5,3 cm", RED, "bold"),
+    ("oben links    9,0 / 9,3 cm", RED, "bold"),
+    ("oben rechts   17,7 / 9,3 cm", RED, "bold"),
+    ("(von links / von unten)", DIM, "normal"),
     ("", None, ""),
-    ("Bohrlöcher (rot) = Mitte ± halber", RED, "bold"),
-    ("Lochabstand, auf 7,3 cm Höhe", RED, "normal"),
-    ("Beispiel 6,4 cm → 10,15 und 16,55 cm", RED, "normal"),
-    ("Beispiel 9,6 cm → 8,55 und 18,15 cm", RED, "normal"),
+    ("Rundum gleich: links/rechts 9,0 cm,", INK, "normal"),
+    ("oben/unten 5,3 cm bis zum Rand", INK, "normal"),
     ("", None, ""),
-    ("Von vorne durchbohren (meist 4,5 mm),", DIM, "normal"),
-    ("hinten ein Reststück gegenhalten,", DIM, "normal"),
-    ("Griff von innen festschrauben.", DIM, "normal"),
-    ("Pappschablone → alle 5 Griffe gleich.", DIM, "bold"),
+    ("Rechteck anzeichnen, Griff hineinlegen,", DIM, "normal"),
+    ("Bohrpunkte durch die Löcher markieren.", DIM, "normal"),
 ]):
     if c:
-        text(tx, fy + 10 + i * 24, t, 16, "start", c, w)
+        text(tx, fy + 4 + i * 23, t, 15.5, "start", c, w)
 
 # ================= 2 SEITE mit Schiene =================
 k = 1.3
@@ -123,25 +126,28 @@ for i, (t, c, w) in enumerate([
 
 # ================= 3 TÜR =================
 d = 0.62
-dx0, dy0 = 1290, 150
+dx0, dy0 = 1262, 150
 text(dx0 - 30, dy0 - 20, "3  Tür (von vorne)", 21, "start", INK, "bold")
 rect(dx0, dy0, 267 * d, 482 * d, "#f3e2c1")
 for (x0, z0, w, h) in ((0, 0, 46, 482), (221, 0, 46, 482), (46, 436, 175, 46), (46, 0, 175, 46)):
     rect(dx0 + x0 * d, dy0 + (482 - z0 - h) * d, w * d, h * d, WOOD, INK, 1.2)
 gx, gy = dx0 + 23 * d, dy0 + (482 - 241) * d
-rect(gx - 16.5 * d, gy - 48 * d, 33 * d, 96 * d, BRASS, "#7a5f22", 1.4)
-for dzm in (-32, 32):
-    hole(gx, gy + dzm * d, 4)
-dh(dx0, gx, dy0 + 482 * d + 30, "2,3", BLUE, 14)
-dv(dy0 + 482 * d, gy, dx0 + 267 * d + 16, "24,1 cm", BLUE, 14)
-line(dx0 + 23 * d, gy, dx0 + 267 * d + 22, gy, BLUE, 0.8, "4,3")
+rect(gx - 20 * d, gy - 43.5 * d, 40 * d, 87 * d, BRASS, "#7a5f22", 1.4)
+for (xx, yy) in ((gx - 20 * d, gy - 43.5 * d), (gx + 20 * d, gy - 43.5 * d), (gx - 20 * d, gy + 43.5 * d), (gx + 20 * d, gy + 43.5 * d)):
+    add(f'<circle cx="{xx:.1f}" cy="{yy:.1f}" r="3" fill="{RED}"/>')
+dv(dy0 + 482 * d, gy + 43.5 * d, dx0 + 267 * d + 16, "19,75", BLUE, 13)
+dv(dy0 + 482 * d, gy - 43.5 * d, dx0 + 267 * d + 56, "28,45", BLUE, 13)
+line(gx + 20 * d, gy + 43.5 * d, dx0 + 267 * d + 22, gy + 43.5 * d, BLUE, 0.8, "4,3")
+line(gx + 20 * d, gy - 43.5 * d, dx0 + 267 * d + 62, gy - 43.5 * d, BLUE, 0.8, "4,3")
 for i, (t, c, w) in enumerate([
-    ("Griff senkrecht auf der", INK, "bold"),
-    ("linken Leiste: 2,3 cm vom", INK, "normal"),
-    ("linken Rand, Mitte 24,1 cm", INK, "normal"),
-    ("über der Unterkante der Tür.", INK, "normal"),
+    ("Griff senkrecht auf der linken", INK, "bold"),
+    ("Leiste (4,6 cm breit), mittig:", INK, "normal"),
+    ("Ecken 0,3 / 19,75 · 4,3 / 19,75", RED, "bold"),
+    ("      0,3 / 28,45 · 4,3 / 28,45 cm", RED, "bold"),
+    ("(vom linken Türrand / von unten)", DIM, "normal"),
+    ("Nur 0,3 cm Rand je Seite – vorher", DIM, "normal"),
+    ("auflegen und ansehen.", DIM, "normal"),
     ("Schrauben ca. M4 × 35 mm", RED, "bold"),
-    ("(Tür + Leiste = 2,8 cm)", RED, "normal"),
 ]):
     text(dx0 - 30, dy0 + 482 * d + 70 + i * 21, t, 13.5, "start", c, w)
 
