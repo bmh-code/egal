@@ -1,5 +1,13 @@
 # Schreibtisch – Bauplan (geprüfter Stand)
 
+> **Stand 25.12.2026 – zerlegbar für den Transport (gilt vor allem unten Stehenden):**
+> - Verbindungsplatte wird **nicht verleimt**. Trennplatten ↔ Verbindungsplatte: **Quermutter M6** (Ø 10 mm, ca. 20 mm lang) im Querloch Ø 10 mm von der Schrankseite (3,5 cm unter der Oberkante, 2,4 cm tief) + **Schraube M6 × 70 mm Senkkopf** von oben. Loch 7 mm durch die Verbindungsplatte (oben versenkt) und ca. 4,5 cm tief in die Trennplatte. Je Trennplatte 5 Stück. Bild: `quermutter.png`.
+> - Seitenplatten ↔ Verbindungsplatte: Dübel 8 × 40 mm **nur in der Verbindungsplatte eingeleimt**, in der Seitenplatte trocken gesteckt.
+> - **Rückwand geschraubt** statt geleimt/genagelt: Schrauben ca. 3,5 × 16 mm Flachkopf, alle 15–20 cm, 2 mm vorbohren (ca. 30 Stück).
+> - Transportteile: 2 Seitenblöcke (verleimt), Verbindungsplatte, Tischplatte, Rückwand mit Beinraum-Verzierung, 5 Schubladen.
+> - Aufbau: Blöcke hinstellen → Verbindungsplatte auflegen, Blöcke von außen auf die Dübel schieben → Quermuttern einsetzen, ausrichten, Schrauben M6 × 70 anziehen → Rückwand schrauben → Tischplatte.
+> - Entfällt: Schrauben 5 × 80 mm, Querdübel 10 mm, Drahtstifte der Rückwand.
+
 > **Stand 05.11.2026 – Änderungen gegenüber den Maßen unten (gültig sind diese):**
 > - Verbindungsplatte und Trennplatten **2,8 cm** statt 2,7 cm (online bestellt, Faser längs). Trennplatten 69,2 × 59 cm, Innenhöhe 69,2 cm, oberstes Fach 14,9 cm.
 > - Öffnungen bleiben 27 cm, Beinraum 56,4 cm; Trennplatten bei 31–33,8 cm und 90,2–93 cm von der linken Außenkante.
@@ -105,8 +113,8 @@ Bild: `duebelplan.png`. Vorhandenes Set: Dübel 6 × 30 (26 Stk.), 8 × 40 (22 S
 
 | Verbindung | Dübel | Anzahl | Bohrtiefe |
 |---|---|---|---|
-| Seitenplatte ↔ Verbindungsplatte | 8 × 40 | 2 × 5 = 10 | 21 mm in beide Teile |
-| Senkrechte Trennplatte ↔ Verbindungsplatte | Leim + Schrauben 5 × 80 Teilgewinde von oben (statt Dübel) | 2 × 5 = 10 | Verbindungsplatte 5 mm durch, versenkt; Trennplatte 3 mm, ca. 55 tief; optional Querdübel 10 mm |
+| Seitenplatte ↔ Verbindungsplatte | 8 × 40, nur in der Verbindungsplatte geleimt, in der Seitenplatte trocken | 2 × 5 = 10 | 21 mm in beide Teile |
+| Senkrechte Trennplatte ↔ Verbindungsplatte | Quermutter M6 + Schraube M6 × 70 Senkkopf, ohne Leim (lösbar) | 2 × 5 = 10 | Verbindungsplatte 7 mm durch, versenkt; Trennplatte 7 mm, ca. 45 tief; Querloch 10 mm, 24 tief, 35 unter Oberkante, von der Schrankseite |
 | Fachboden/Bodenbrett ↔ Seitenplatte / Trennplatte | 6 × 30 | 5 Bretter × 6 = 30 | Seitenplatte 17 / Brett 15; Trennplatte 12 / Brett 19 |
 | Schubladenecken | 6 × 30 | 5 × 8 = 40 | 12 mm in der Fläche, 19 mm in der Stirnseite |
 
@@ -127,7 +135,7 @@ Leimholz ist Massivholz: Es verzieht sich wenig, wird aber quer zur Faser je nac
 
 - Tischplatte nicht verleimen, sondern von unten mit 8 Schrauben M6 × 40 + großen Unterlegscheiben durch 8-mm-Löcher in der Verbindungsplatte in Einschraubmuffen M6 (13–15 mm lang) in der Tischplatte befestigen. Muffenlöcher höchstens 16 mm tief. Abnehmbar für den Transport, Metallgewinde leiert nicht aus.
 - Fachböden und Bodenbrett: Die Dübel sind die Verbindung und tragen das Brett. Vorderer Dübel (50 mm) normal mit Leim, dazu ca. 15 cm Leim auf der Kante vorne. Die beiden hinteren Dübel (295 und 540 mm) in der Seiten-/Trennplatte mit 6 mm bohren und einleimen, im Fachboden aber mit **8 mm** bohren und **ohne Leim** – so hat der Dübel ca. 1 mm Spiel nach vorne/hinten und die Platte kann arbeiten, ohne dass eine Fuge reißt.
-- Verbindungsplatte ↔ Seitenplatten: Faser passt (beide arbeiten in der Tiefe), normal verleimen.
+- Verbindungsplatte ↔ Seitenplatten: Faser passt (beide arbeiten in der Tiefe). Für den Transport nicht verleimt: Dübel nur in der Verbindungsplatte eingeleimt.
 
 ## 6. Oberfläche: Lasur Nussbaum (alles Holz, 2–3 Anstriche)
 
@@ -178,7 +186,7 @@ Vor dem Zuschnitt der Trennplatten die echte Dicke der Verbindungsplatte messen 
 | Scharniere für innenliegende Tür (Tür 10 mm zurückgesetzt) | 2–3 | fehlt |
 | Magnetschnäpper | 1 | fehlt |
 | Messinggriffe | 6 (5 Schubladen + 1 Tür) | 7 € pro Stück |
-| Schrauben 5 × 80 Teilgewinde (Trennplatten von oben) | 10 | prüfen, ob vorhanden |
+| Quermuttern M6 (Ø 10 mm, ca. 20 mm lang) + Schrauben M6 × 70 Senkkopf (Trennplatten, lösbar) | je 10 | kaufen |
 | Tischplatten-Befestigung: 8 Einschraubmuffen M6 (13–15 mm), 8 Schrauben M6 × 40, 8 große Unterlegscheiben (von unten durch 8-mm-Löcher in der Verbindungsplatte, damit das Holz arbeiten kann) | je 8 | kaufen |
 
 ### F) Verbinden, Kleben, Schrauben
@@ -191,7 +199,7 @@ Vor dem Zuschnitt der Trennplatten die echte Dicke der Verbindungsplatte messen 
 | Spanngurte mit Latten als Zulagen | 3–4 | fehlt |
 | kleine Schraubzwingen (Türleisten) | 2–4, oder Gewichte | fehlt |
 | Schrauben 3 × 15 (Beinraum-Leisten von hinten) | ca. 15 | prüfen, ob vorhanden |
-| Nägel oder Schrauben für die Rückwand | ca. 40 | prüfen, ob vorhanden |
+| Schrauben 3,5 × 16 Flachkopf für die Rückwand (lösbar) | ca. 30 | kaufen |
 
 ### G) Oberfläche
 
